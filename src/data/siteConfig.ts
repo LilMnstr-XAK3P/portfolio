@@ -19,7 +19,7 @@ export const siteConfig = {
     { label: 'Contributions', path: '/contributions' },
     { label: 'Professional Development', path: '/professional-development' },
     { label: 'Student Success', path: '/student-success' },
-    { label: 'Media & Outreach', path: '/media' },
+    { label: 'Public Relations', path: '/media' },
     { label: 'CV', path: '/cv' },
     { label: 'Contact', path: '/contact' },
   ],

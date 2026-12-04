@@ -8,8 +8,8 @@ import { publicOnly, sortByDateDesc } from '../lib/dataUtils';
 
 export function MediaPage() {
   useSeo(
-    'Media & Outreach',
-    'Television interviews, LinkedIn articles, community presentations, and cybersecurity outreach.',
+    'Public Relations',
+    'Television interviews, podcasts, LinkedIn articles, community presentations, and cybersecurity outreach.',
   );
 
   const visible = sortByDateDesc(publicOnly(mediaItems));
@@ -21,8 +21,8 @@ export function MediaPage() {
     <div className="container-content space-y-14 py-10">
       <SectionHeading
         as="h1"
-        title="Media & Outreach"
-        subtitle="Public communication about cybersecurity education, careers, and the CSN program."
+        title="Public Relations"
+        subtitle="Media appearances and public communication — television, podcasts, articles, and outreach about cybersecurity education, careers, and the CSN program."
       />
 
       {/* Featured interview */}

@@ -10,24 +10,6 @@ import type { ProfessionalActivity } from './types';
  */
 export const professionalDevelopment: ProfessionalActivity[] = [
   {
-    id: 'insomniac-tv-2026',
-    title: 'Television Interview — Insomniac Television',
-    organization: 'NBC Channel 3, Las Vegas',
-    startDate: '2026-04-09',
-    displayDate: 'April 9, 2026',
-    type: 'Interview',
-    category: 'Media and Outreach',
-    format: 'Television',
-    hours: 0.67, // 40 minutes
-    summary:
-      'Televised interview hosted by Jonathan Scott covering the CSN cybersecurity program, cybersecurity careers, educational opportunities, and workforce preparation.',
-    skills: ['Public communication', 'Program advocacy', 'Community outreach'],
-    impact: 'Raised public awareness of CSN cybersecurity programs and career pathways.',
-    tags: ['media', 'outreach', 'cybersecurity'],
-    featured: true,
-    public: true,
-  },
-  {
     id: 'cte-pathway-meeting-2026',
     title: 'Cybersecurity Program Curriculum Update and CTE Pathway Alignment Meeting',
     organization: 'College of Southern Nevada',
@@ -584,37 +566,38 @@ export const professionalDevelopment: ProfessionalActivity[] = [
   },
   {
     id: 'working-connections-plus-2022',
-    title: 'Working Connections “Plus” IT Faculty Development Institute',
-    provider: 'National Convergence Technology Center (NSF ATE)',
-    startDate: '2021-07-01',
-    displayDate: '2021–2022',
+    title: 'Working Connections “Plus” IT Faculty Development Institute — AWS Cloud Architecting',
+    provider: 'Working Connections (National Convergence Technology Center, NSF ATE)',
+    startDate: '2022-01-03',
+    endDate: '2022-01-07',
+    displayDate: 'Winter 2021–2022',
     type: 'Institute',
     category: 'Curriculum Development',
-    format: 'Faculty development institute',
-    certificate: true,
-    // TODO (owner): certificate filename indicates an AWS / cloud-computing
-    // emphasis; the certificate text layer does not state it. Confirm the track.
+    format: 'One-week faculty development institute (8 a.m.–2 p.m.)',
+    hours: 30, // one week, 8 a.m.–2 p.m. (~6 hrs/day × 5 days)
+    certificate: true, // certificate of participation
     summary:
-      'Participated in the 2021–22 Working Connections “Plus” IT Faculty Development Institute (National Convergence Technology Center), an NSF-supported program building faculty capacity in emerging information-technology topics.',
-    skills: ['Faculty development', 'Emerging IT curriculum'],
-    tags: ['faculty-development', 'curriculum'],
+      'One-week Working Connections “Plus” IT Faculty Development Institute with an emphasis in AWS Cloud Architecting (Winter 2021–2022), building faculty capacity to teach cloud architecture on Amazon Web Services. Certificate of participation.',
+    skills: ['AWS', 'Cloud architecting', 'Cloud computing', 'Faculty development'],
+    tags: ['faculty-development', 'cloud-security', 'aws', 'certificate'],
     public: true,
   },
   {
     id: 'working-connections-datascience-2021',
-    title: 'Working Connections Institute — Two-Year Data Science Degree',
-    provider: 'Florida State College at Jacksonville (NSF ATE)',
+    title: 'Working Connections IT Faculty Development Institute — Two-Year Data Science Degree',
+    provider: 'Working Connections (National Convergence Technology Center, NSF ATE)',
     startDate: '2021-06-21',
     endDate: '2021-06-25',
-    displayDate: 'June 21–25, 2021',
+    displayDate: 'Summer 2021 (June 21–25)',
     type: 'Institute',
     category: 'Curriculum Development',
-    format: 'Faculty development institute',
+    format: 'One-week faculty development institute (8 a.m.–2 p.m.)',
+    hours: 30, // one week, 8 a.m.–2 p.m. (~6 hrs/day × 5 days)
     certificate: true,
     summary:
-      'Completed the 2021 Working Connections IT Faculty Development Institute session "The Nuts and Bolts of a Two-Year Data Science Degree," on designing associate-level data science curriculum.',
+      'One-week Working Connections IT Faculty Development Institute session, "The Nuts and Bolts of a Two-Year Data Science Degree" (Summer 2021, hosted at Florida State College at Jacksonville) — on designing associate-level data science curriculum.',
     skills: ['Curriculum design', 'Data science education', 'Faculty development'],
-    tags: ['faculty-development', 'curriculum', 'data-science'],
+    tags: ['faculty-development', 'curriculum', 'data-science', 'certificate'],
     public: true,
   },
   {

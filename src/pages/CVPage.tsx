@@ -286,7 +286,7 @@ function buildSections(): CVSection[] {
     },
     {
       id: 'media',
-      title: 'Media & Outreach',
+      title: 'Public Relations',
       areas: ['Student Success', 'Professional Service'],
       content: (
         <div className="divide-y divide-stone-100 dark:divide-stone-800">
