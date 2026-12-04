@@ -10,6 +10,32 @@ import type { ProfessionalActivity } from './types';
  */
 export const professionalDevelopment: ProfessionalActivity[] = [
   {
+    id: 'working-connections-ai-cyber-2026',
+    title: 'Working Connections — Intermediate AI + Cyber: AI Powered Cybersecurity',
+    provider: 'Working Connections (NSF National IT Innovation Center, NITIC)',
+    // Fall 2026; exact dates not specified. startDate is approximate (used for
+    // sorting). TODO (owner): confirm dates and whether it was the usual
+    // one-week, 8 a.m.–2 p.m. format (~30 hrs) so hours can be added.
+    startDate: '2026-11-01',
+    displayDate: 'Fall 2026',
+    type: 'Institute',
+    category: 'Artificial Intelligence',
+    format: 'Faculty development institute',
+    certificate: true, // Credly digital badge
+    summary:
+      'Working Connections institute "Intermediate AI + Cyber: AI Powered Cybersecurity," building faculty capacity in applying AI to cybersecurity practice and instruction. Earned a verifiable Credly digital badge.',
+    skills: ['AI-powered cybersecurity', 'Applied AI', 'Faculty development'],
+    evidence: [
+      {
+        label: 'Verify badge (Credly)',
+        href: 'https://www.credly.com/badges/7c6c625a-eb1d-4b26-b5ef-a13fcb569049/public_url',
+      },
+    ],
+    tags: ['ai', 'cybersecurity', 'faculty-development', 'certificate'],
+    featured: true,
+    public: true,
+  },
+  {
     id: 'cte-pathway-meeting-2026',
     title: 'Cybersecurity Program Curriculum Update and CTE Pathway Alignment Meeting',
     organization: 'College of Southern Nevada',
