@@ -10,6 +10,23 @@ import type { ProfessionalActivity } from './types';
  */
 export const professionalDevelopment: ProfessionalActivity[] = [
   {
+    id: 'college-board-ap-summit-2026',
+    title: 'College Board AP Summit — Advanced Placement Cybersecurity',
+    provider: 'College Board',
+    startDate: '2026-10-09',
+    displayDate: 'October 9–11, 2026',
+    type: 'Summit',
+    category: 'Cybersecurity Education',
+    format: '3-day summit',
+    // hours left undefined (excluded from totals) until the schedule is confirmed.
+    summary:
+      'Participated in the three-day College Board Advanced Placement Summit for the new AP cybersecurity exams to be offered to high-school students. Reviewed and tested exam content and completed extensive AP Reading training on scoring the free-response (non–multiple-choice) portion of the exams.',
+    skills: ['Advanced Placement assessment', 'Exam scoring / AP Reading', 'Cybersecurity curriculum'],
+    tags: ['cybersecurity', 'assessment', 'advanced-placement', 'k12'],
+    featured: true,
+    public: true,
+  },
+  {
     id: 'comptia-secplus-sy0801-ttt-2026',
     title: 'CompTIA Security+ (SY0-801) Train-the-Trainer',
     provider: 'CompTIA (CIN)',
