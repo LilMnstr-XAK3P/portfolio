@@ -18,7 +18,7 @@ export const professionalDevelopment: ProfessionalActivity[] = [
     type: 'Summit',
     category: 'Cybersecurity Education',
     format: '3-day summit',
-    // hours left undefined (excluded from totals) until the schedule is confirmed.
+    hours: 20,
     summary:
       'Participated in the three-day College Board Advanced Placement Summit for the new AP cybersecurity exams to be offered to high-school students. Reviewed and tested exam content and completed extensive AP Reading training on scoring the free-response (non–multiple-choice) portion of the exams.',
     skills: ['Advanced Placement assessment', 'Exam scoring / AP Reading', 'Cybersecurity curriculum'],
