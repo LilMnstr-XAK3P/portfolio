@@ -10,6 +10,25 @@ import type { ProfessionalActivity } from './types';
  */
 export const professionalDevelopment: ProfessionalActivity[] = [
   {
+    id: 'comptia-secplus-sy0801-ttt-2026',
+    title: 'CompTIA Security+ (SY0-801) Train-the-Trainer',
+    provider: 'CompTIA (CIN)',
+    // 3 weeks, Tuesdays & Thursdays, 10 a.m.–2 p.m. (6 × 4 hrs = 24 hrs).
+    startDate: '2026-11-01',
+    displayDate: 'Fall 2026',
+    type: 'Train-the-Trainer',
+    category: 'Cybersecurity Education',
+    format: '3-week instructor series · Tue & Thu, 10 a.m.–2 p.m.',
+    hours: 24,
+    certificate: true, // Certificate of attendance
+    summary:
+      'Completed the CompTIA Train-the-Trainer series for the new Security+ (SY0-801) course, preparing to deliver certification-aligned Security+ instruction on the updated objectives. Received a certificate of attendance and an exam voucher; the SY0-801 exam has not yet been taken.',
+    skills: ['Security+ instruction', 'Certification-aligned teaching'],
+    tags: ['cybersecurity', 'train-the-trainer', 'comptia', 'certificate'],
+    featured: true,
+    public: true,
+  },
+  {
     id: 'ai-for-educators-policies-compliance-2026',
     title: 'AI Policies and Compliance in Education',
     provider: 'AI for Educators',
