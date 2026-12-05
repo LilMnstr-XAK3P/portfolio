@@ -10,6 +10,24 @@ import type { ProfessionalActivity } from './types';
  */
 export const professionalDevelopment: ProfessionalActivity[] = [
   {
+    id: 'ai-for-educators-policies-compliance-2026',
+    title: 'AI Policies and Compliance in Education',
+    provider: 'AI for Educators',
+    // 6 weekly Thursday sessions, 8–9 a.m. (6 × 1 hr = 6 hrs).
+    startDate: '2026-11-01',
+    displayDate: 'Fall 2026',
+    type: 'Course',
+    category: 'Artificial Intelligence',
+    format: '6-week course · Thursdays, 8–9 a.m.',
+    hours: 6,
+    summary:
+      'Six-week professional-development course on developing and applying responsible AI policies and compliance practices in educational settings.',
+    skills: ['AI policy', 'AI compliance', 'Responsible AI in education'],
+    tags: ['ai', 'policy', 'compliance', 'faculty-development'],
+    featured: true,
+    public: true,
+  },
+  {
     id: 'working-connections-ai-cyber-2026',
     title: 'Working Connections — Intermediate AI + Cyber: AI Powered Cybersecurity',
     provider: 'Working Connections (NSF National IT Innovation Center, NITIC)',
