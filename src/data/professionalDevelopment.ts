@@ -13,14 +13,14 @@ export const professionalDevelopment: ProfessionalActivity[] = [
     id: 'working-connections-ai-cyber-2026',
     title: 'Working Connections — Intermediate AI + Cyber: AI Powered Cybersecurity',
     provider: 'Working Connections (NSF National IT Innovation Center, NITIC)',
-    // Fall 2026; exact dates not specified. startDate is approximate (used for
-    // sorting). TODO (owner): confirm dates and whether it was the usual
-    // one-week, 8 a.m.–2 p.m. format (~30 hrs) so hours can be added.
+    // Fall 2026; delivered as 6 weekly Friday sessions, 10 a.m.–1 p.m.
+    // (6 × 3 hrs = 18 hrs). startDate is approximate (used for sorting).
     startDate: '2026-11-01',
     displayDate: 'Fall 2026',
     type: 'Institute',
     category: 'Artificial Intelligence',
-    format: 'Faculty development institute',
+    format: '6-week faculty institute · Fridays, 10 a.m.–1 p.m.',
+    hours: 18,
     certificate: true, // Credly digital badge
     summary:
       'Working Connections institute "Intermediate AI + Cyber: AI Powered Cybersecurity," building faculty capacity in applying AI to cybersecurity practice and instruction. Earned a verifiable Credly digital badge.',
